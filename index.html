@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LiDARで計測した、ちいかわのハッピーセットのおもちゃを360度から観察できる授業課題サイトです。">
+  <title>ハッピーセット® ちいかわ｜3Dおもちゃ図鑑</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="ページ上部へ">
+        <span class="brand-arches" aria-hidden="true">M</span>
+        <span><small>HAPPY SET</small>3D TOY BOOK</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="sr-only">メニューを開閉</span><span></span><span></span><span></span>
+      </button>
+      <nav id="global-nav" aria-label="メインナビゲーション">
+        <a href="#top">トップ</a><a href="#toys">おもちゃ紹介</a><a href="#howto">遊び方</a><a href="#sales">販売情報</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">HAPPY SET® × CHIIKAWA</p>
+        <h1 id="hero-title"><span>ちいかわのおもちゃを</span><strong>360°</strong>見てみよう！</h1>
+        <p>正面だけではわからなかった、制服の後ろ姿や小さな造形まで。LiDARで計測した4つのおもちゃを自由に動かして観察できます。</p>
+        <div class="sale-chip"><span>第2弾</span> 2026.5.29 FRI — 6.11 THU</div>
+        <a class="cta" href="#toys">3Dおもちゃを見る <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="bubble bubble-a">3D</span><span class="bubble bubble-b">360°</span>
+        <div class="happy-box"><span>HAPPY</span><b>SET</b><i>!</i></div>
+        <span class="fries">▥</span>
+      </div>
+    </section>
+
+    <section class="intro section" id="toys" aria-labelledby="toys-title">
+      <p class="section-kicker">LINE UP</p>
+      <h2 id="toys-title">第2弾のおもちゃ</h2>
+      <p class="section-lead">カードの中をドラッグして360°回転。ホイールまたはピンチ操作で拡大・縮小できます。</p>
+      <div id="toy-grid" class="toy-grid" aria-live="polite"></div>
+      <noscript><p class="notice">3D表示にはJavaScriptが必要です。対象のおもちゃは、古本屋・モモンガ・シーサー・うさぎの4種類です。</p></noscript>
+    </section>
+
+    <section class="why section" aria-labelledby="why-title">
+      <div class="why-copy">
+        <p class="section-kicker">BEFORE / AFTER</p>
+        <h2 id="why-title">写真から、触れる3Dへ。</h2>
+        <p>従来の正面画像だけでは分かりにくかった背面や側面も、3Dモデルなら好きな角度から確認できます。購入前に、おもちゃ全体の形や立体感をつかみやすくする提案です。</p>
+        <ul><li>前後左右から形状を確認</li><li>細部まで拡大して観察</li><li>PC・スマートフォンの両方で操作</li></ul>
+      </div>
+      <div class="comparison" aria-label="従来の画像表示と3D表示の比較">
+        <div class="compare-card before"><span>BEFORE</span><div class="flat-toy">正面</div><p>見える方向が固定</p></div>
+        <div class="compare-arrow" aria-hidden="true">→</div>
+        <div class="compare-card after"><span>AFTER</span><div class="orbit-toy">3D<em>↻</em></div><p>360°自由に確認</p></div>
+      </div>
+    </section>
+
+    <section class="howto section" id="howto" aria-labelledby="howto-title">
+      <p class="section-kicker">HOW TO PLAY</p><h2 id="howto-title">かんたん3ステップ</h2>
+      <div class="steps">
+        <article><b>1</b><span aria-hidden="true">☝</span><h3>ドラッグ</h3><p>指やマウスを動かして、おもちゃを回転。</p></article>
+        <article><b>2</b><span aria-hidden="true">⊕</span><h3>拡大・縮小</h3><p>ピンチやホイールで、気になる部分を観察。</p></article>
+        <article><b>3</b><span aria-hidden="true">↺</span><h3>正面へ戻す</h3><p>リセットボタンで、いつでも最初の向きへ。</p></article>
+      </div>
+    </section>
+
+    <section class="sales section" id="sales" aria-labelledby="sales-title">
+      <div><p class="section-kicker light">INFORMATION</p><h2 id="sales-title">販売情報</h2><p>ハッピーセット®「ちいかわ」は、マクドナルドのマネージャーやクルー姿の3Dフィギュア・ペンシルトッパーです。</p></div>
+      <dl><div><dt>販売期間</dt><dd>2026年5月15日（金）から約4週間予定</dd></div><div><dt>第2弾</dt><dd>5月29日（金）～6月11日（木）</dd></div><div><dt>種類</dt><dd>全8種（本サイトでは計測した4種を掲載）</dd></div></dl>
+      <p class="sales-note">数量限定・なくなり次第終了。おもちゃは選べません。販売方法や日程は変更される場合があります。</p>
+    </section>
+
+    <section class="notes section" aria-labelledby="notes-title">
+      <h2 id="notes-title">ご案内</h2>
+      <p>このページは授業課題として制作した非公式の再現・提案サイトです。日本マクドナルド株式会社および「ちいかわ」の権利者とは関係ありません。商品名、作品名などの権利は各権利者に帰属します。掲載した3Dモデルは実験実習で計測したデータです。実際の販売情報は公式サイトでご確認ください。</p>
+      <p>販売情報・デザイン参考：<a href="https://www.mcdonalds.co.jp/company/news/2026/0508a/" target="_blank" rel="noreferrer">日本マクドナルド公式ニュースリリース</a></p>
+    </section>
+  </main>
+
+  <footer><div><span class="footer-mark" aria-hidden="true">M</span><p>© 2026 授業課題用・非公式サイト</p><a href="#top">ページ上部へ ↑</a></div></footer>
+</body>
+</html>
